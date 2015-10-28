@@ -42,7 +42,7 @@
     * git remote add upstream https://github.com/mamamoo-ios/NearHoneyTip.git
     * git fetch upstream
     * git merge upstream/master
-    * git branch Ma-이름이름
+    * git branch Ma-이름
     * git checkout Ma-branch이름 (브랜치랑 체크아웃 같이 하려면 git checkout -b Ma-branch이름)
     * git rebase master (주의! rebase는 한 번만 할 수 있으므로 branch를 매번 새로 만들어야 함!)
     * git add, commit, push origin Ma-taskbranch
