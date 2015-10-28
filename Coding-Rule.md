@@ -17,6 +17,9 @@ if () {<br />
 while () {<br />
 //<br />
 }<br />
-for (int i;i < 5;i++) {<br />
+for (int i; i < 5; i++) {<br />
 //<br />
 }<br />
+3.3 연산자: <br />
+a = b<br />
+a < b<br />
