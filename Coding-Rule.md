@@ -46,6 +46,6 @@
 (branch 만들고 체크아웃 따로 하려면<br />- git branch Ma-branch이름<br />- git checkout Ma-branch이름)
     * git rebase master<br />(주의! rebase는 한 번만 할 수 있으므로 branch를 매번 새로 만들어야 함!)
     * git add, commit, push origin Ma-taskbranch
-    * 깃허브 가서 new pull request
+    * 깃허브의 branch로 가서 new pull request
 
 5.File 이름
