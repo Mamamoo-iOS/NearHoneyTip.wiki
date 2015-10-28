@@ -9,17 +9,18 @@
 3. 띄어쓰기<br />
 3.1 함수명: method()<br />
 3.2 codition & loop: <br />
-if () {<br />
+    * if () {<br />
 //<br />
 } else if () {<br />
 //<br />
 }<br />
-while () {<br />
+    * while () {<br />
 //<br />
 }<br />
-for (int i; i < 5; i++) {<br />
+    * for (int i; i < 5; i++) {<br />
 //<br />
 }<br />
+
 3.3 연산자: <br />
 a = b<br />
 a < b<br />
