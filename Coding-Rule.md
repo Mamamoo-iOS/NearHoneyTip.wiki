@@ -22,9 +22,9 @@
     * for (int i; i < 5; i++) {<br />
 //<br />
 }<br />
-    * switch (<#expression#>) {<br />
-  case <#constant#>:<br />
-    <#statements#><br />
+    * switch () {<br />
+  case //:<br />
+    //<br />
     break;<br />
 <br />
   default:<br />
