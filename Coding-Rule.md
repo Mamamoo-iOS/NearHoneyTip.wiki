@@ -25,3 +25,16 @@
 * 3.3 연산자:
     * a = b<br />
     * a < b<br />
+
+4.github usage<br />
+* branch name: Ma-login or Ma-????
+* commit message: [Ma/class] modify method(or property) v0.1
+* merge 순서: 
+    * git remote add upstream https://github.com/mamamoo-ios/NearHoneyTip.git
+    * git fetch upstream
+    * git merge upstream/master
+    * git branch Ma-taskbranch
+    * git checkout Ma-taskbranch
+    * git rebase master
+    * git add, commit, push origin Ma-taskbranch
+    * 깃허브 가서 new pull request
