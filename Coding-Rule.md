@@ -28,7 +28,8 @@
 
 4.github usage<br />
 * branch name: Ma-login or Ma-????
-* commit message: [Ma/class] modify method(or property) v0.1
+* commit message: [name/file] verb object version<br/>
+    ex) [Ma/class] modify method(or property) v0.1
 * merge 순서: 
     * git remote add upstream https://github.com/mamamoo-ios/NearHoneyTip.git
     * git fetch upstream
