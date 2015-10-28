@@ -36,7 +36,7 @@
     * git merge upstream/master
     * git branch Ma-taskbranch
     * git checkout Ma-taskbranch
-    * git rebase master
+    * git rebase master (주의! rebase는 한 번만 할 수 있으므로 branch를 매번 새로 만들어야 함!)
     * git add, commit, push origin Ma-taskbranch
     * 깃허브 가서 new pull request
 
