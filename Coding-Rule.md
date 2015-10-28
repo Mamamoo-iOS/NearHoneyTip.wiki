@@ -43,8 +43,8 @@
     * git fetch upstream
     * git merge upstream/master
     * git checkout -b Ma-branch이름 <br />
-(branch 만들고 체크아웃 따로 하려면<br />git branch Ma-branch이름<br />git checkout Ma-branch이름)
-    * git rebase master (주의! rebase는 한 번만 할 수 있으므로 branch를 매번 새로 만들어야 함!)
+(branch 만들고 체크아웃 따로 하려면<br />- git branch Ma-branch이름<br />- git checkout Ma-branch이름)
+    * git rebase master<br />(주의! rebase는 한 번만 할 수 있으므로 branch를 매번 새로 만들어야 함!)
     * git add, commit, push origin Ma-taskbranch
     * 깃허브 가서 new pull request
 
