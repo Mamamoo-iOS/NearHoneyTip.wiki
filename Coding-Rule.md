@@ -22,6 +22,14 @@
     * for (int i; i < 5; i++) {<br />
 //<br />
 }<br />
+    * switch (<#expression#>) {
+  case <#constant#>:
+    <#statements#>
+    break;
+
+  default:
+    break;
+}
 * 3.3 연산자:
     * a = b<br />
     * a < b<br />
