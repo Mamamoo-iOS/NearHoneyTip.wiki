@@ -34,7 +34,10 @@
     * a = b<br />
     * a < b<br />
 
-4.github usage<br />
+4.comment
+* 클래스 :  @end // (Class name)
+
+5.github usage<br />
 * branch name: Ma-login or Ma-????
 * commit message: [name/file] verb object version<br/>
     ex) [Ma/class] modify method(or property) v0.1
