@@ -4,7 +4,7 @@
 <br />
 
 2.파일이름<br />
-* 2.1 Prefix: MOO<br />
+* 2.1 Prefix: NHT<br />
 * 2.2 Method & Property: Coding guidelines for Cocoa 문서를 따름<br />
 <br />
 
