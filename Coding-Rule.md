@@ -42,7 +42,6 @@
 * commit message: [name/file] verb object version<br/>
     ex) [Ma/class] modify method(or property) v0.1
 * merge 순서: 
-    * git remote add upstream https://github.com/mamamoo-ios/NearHoneyTip.git
     * git fetch upstream
     * git merge upstream/master
     * git checkout -b Ma-branch이름 <br />
@@ -51,4 +50,17 @@
     * git add, commit, push origin Ma-taskbranch
     * 깃허브의 branch로 가서 new pull request
 
-5.File 이름
+6.github usage (clone 부터)<br />
+* branch name: Ma-login or Ma-????
+* commit message: [name/file] verb object version<br/>
+    ex) [Ma/class] modify method(or property) v0.1
+* merge 순서: 
+    * git clone https://github.com/mamamoo-ios/NearHoneyTip.git
+    * git remote remove origin
+    * git remote add upstream https://github.com/mamamoo-ios/NearHoneyTip.git
+    * git remote add origin https://github.com/팀원깃헙ID/NearHoneyTip.git
+    * git checkout -b Ma-branch이름 <br />
+(branch 만들고 체크아웃 따로 하려면<br />- git branch Ma-branch이름<br />- git checkout Ma-branch이름)
+    * git rebase master<br />(주의! rebase는 한 번만 할 수 있으므로 branch를 매번 새로 만들어야 함!)
+    * git add, commit, push origin Ma-taskbranch
+    * 팀원 깃허브의 branch로 가서 new pull request (자동 생성)
