@@ -54,8 +54,9 @@
 * branch name: Ma-login or Ma-????
 * commit message: [name/file] verb object version<br/>
     ex) [Ma/class] modify method(or property) v0.1
-* merge 순서: 
+* clone~merge 순서: 
     * git clone https://github.com/mamamoo-ios/NearHoneyTip.git
+    * cd NearHoneyTip
     * git remote remove origin
     * git remote add upstream https://github.com/mamamoo-ios/NearHoneyTip.git
     * git remote add origin https://github.com/팀원깃헙ID/NearHoneyTip.git
