@@ -13,3 +13,4 @@
 | 11.16<br />mon | 구글 독스 기능 세분화<br /> 구현할 우선기능 방법 찾아보기 | 은주,윤서,규원 | nil | nil |
 | 11.18<br />wed | 서버 DB CRUD <br /> MaintableView | 은주,윤서,규원 | 규원 | [more](./회고11.18) | 
 | 11.25<br />wed | 메인뷰사진처리, tap기능 구현<br />sidebar, imageload(newTip) study | 은주,윤서,규원 | 규원 | nil |
+| 11.27<br />fri | issue나눔: photopicker<br />master-detail: data managing | 은주,윤서,규원| 규원 | [more](./회고11.27)|
