@@ -16,3 +16,4 @@
 | 11.27<br />fri | issue나눔: photopicker, 질문정리, 서버공부<br />master-detail: data managing | 은주,윤서,규원| 규원 | [more](./회고11.27)|
 | 11.30<br />mon | issue질문(studyIssue참고) | 은주, 윤서, 규원 | 규원 | nil |
 | 12.2<br />wed | (중간)데모, 구닥 업데이트 [details](./12.2) | 은주, 윤서, 규원 | 윤서 | [more](./회고12.2) | 
+| 12.11<br />fri | 기능추가 나눔: server user part<br />이슈해결: linking,user default<br />기능 정책 회의 | 규원 | [more](./회고12.11)| 
