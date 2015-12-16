@@ -17,4 +17,4 @@
 | 11.30<br />mon | issue질문(studyIssue참고) | 은주, 윤서, 규원 | 규원 | nil |
 | 12.2<br />wed | (중간)데모, 구닥 업데이트 [details](./12.2) | 은주, 윤서, 규원 | 윤서 | [more](./회고12.2) | 
 | 12.11<br />fri | 기능추가 나눔: server user part, user의 내 글 보기<br />이슈해결: linking,user default<br />기능 정책 회의 | 은주,윤서,규원 | 규원+은주|[more](./회고12.11)| 
-| 12.16 <br />wed | 모바일에서 테스트, 아이콘 설정, 이슈 정리, 플로팅버튼, user server setting  [details](./12.16) | 은주, 윤서, 규원 | 윤서 | nil | 
+| 12.16 <br />wed | 모바일에서 테스트, 아이콘 설정, 이슈 정리, 플로팅버튼, user server setting  [details](./12.16) | 은주, 윤서, 규원 | 윤서 |[more](./회고12.16)| 
